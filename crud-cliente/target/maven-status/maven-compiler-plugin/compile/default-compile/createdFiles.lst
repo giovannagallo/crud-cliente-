@@ -1,0 +1,8 @@
+umc\devapp\crud_cliente\repository\ClienteRepository.class
+umc\devapp\crud_cliente\controller\ApiExceptionHandler.class
+umc\devapp\crud_cliente\entity\Cliente$ClienteBuilder.class
+umc\devapp\crud_cliente\configuration\CorsConfiguration.class
+umc\devapp\crud_cliente\entity\Cliente.class
+umc\devapp\crud_cliente\service\ClienteService.class
+umc\devapp\crud_cliente\service\DuplicateCpfException.class
+umc\devapp\crud_cliente\controller\ClienteController.class

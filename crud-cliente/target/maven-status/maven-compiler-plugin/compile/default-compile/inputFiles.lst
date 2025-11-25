@@ -1,0 +1,8 @@
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\configuration\CorsConfiguration.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\controller\ApiExceptionHandler.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\controller\ClienteController.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\CrudClienteApplication.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\entity\Cliente.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\repository\ClienteRepository.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\service\ClienteService.java
+C:\Users\gabri\Downloads\crud-cliente\src\main\java\umc\devapp\crud_cliente\service\DuplicateCpfException.java

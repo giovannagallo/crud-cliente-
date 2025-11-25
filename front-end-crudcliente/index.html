@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gerenciamento de Clientes </title>
+    <link rel="stylesheet" href="styles/estilo.css">
+    <script type="text/javascript" src="scripts/script.js" defer></script>
+</head>
+<body>
+
+<h1> Gerenciamento de <b>Clientes</b></h1>
+
+<div class="mydiv-1">
+    <label for="idcliente">Digite o ID do Cliente:</label>
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+        <input type="number" id="idcliente" placeholder="Ex: 123" />
+        <button id="btnConsultar" type="button" onclick="consultarCliente()">Consultar Cliente</button>
+        <button type="button" id="btnAlterar" onclick="atualizarCliente()">Alterar</button>
+        <button type="button" id="btnDeletar" onclick="deletarCliente()">Deletar</button>
+    </div>
+
+
+    <div id="resultado" class="main-div">
+        <p>📄 <b>Dados do Cliente</b></p>
+
+        <!-- Grid de Campos -->
+        <div class="form-grid">
+            <div class="mydiv-2">
+                <label for="txtnome">Nome:</label>
+                <input type="text" id="txtnome" name="txtnome">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtsobrenome">Sobrenome:</label>
+                <input type="text" id="txtsobrenome" name="txtsobrenome">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtemail">Email:</label>
+                <input type="email" id="txtemail" name="txtemail">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txttelefone">Telefone:</label>
+                <input type="text" id="txttelefone" name="txttelefone">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtcpf">CPF:</label>
+                <input type="text" id="txtcpf" name="txtcpf">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtendereco">Endereço:</label>
+                <input type="text" id="txtendereco" name="txtendereco">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtcidade">Cidade:</label>
+                <input type="text" id="txtcidade" name="txtcidade">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtestado">Estado:</label>
+                <input type="text" id="txtestado" name="txtestado">
+            </div>
+
+            <div class="mydiv-2">
+                <label for="txtcep">CEP:</label>
+                <input type="text" id="txtcep" name="txtcep">
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
